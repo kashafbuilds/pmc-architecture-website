@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PMC Architecture & Interior Design</title>
+
+<style>
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #F5F5F5;
+  color: #212121;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #1A237E;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85') center/cover;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  flex-direction: column;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #64B5F6;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 60px 10%;
+}
+
+/* ===== SERVICES ===== */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  position: relative;
+}
+
+.project img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.project p {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 5px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #1A237E;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>PMC Architecture & Interior Design</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Professional Architectural & Interior Design Solutions</h1>
+  <p>We build modern, functional and aesthetic spaces</p>
+  <button>View Projects</button>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <h2>About Us</h2>
+  <p>
+    We are a Project Management Consultant (PMC) specializing in architectural design,
+    interior design and construction management. We turn ideas into reality with modern creativity.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2><br>
+  <div class="services">
+
+    <div class="card">
+      <h3>Architectural Design</h3>
+      <p>Modern and functional building designs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Interior Design</h3>
+      <p>Luxury and elegant interior solutions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Project Management</h3>
+      <p>Complete project planning and execution.</p>
+    </div>
+
+    <div class="card">
+      <h3>Site Supervision</h3>
+      <p>On-site quality control and monitoring.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Our Projects</h2><br>
+
+  <div class="projects">
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <p>Modern House</p>
+    </div>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+      <p>Luxury Interior</p>
+    </div>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+      <p>Office Design</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2><br>
+
+  <div class="contact">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button style="background:#1A237E; color:white; padding:10px; border:none;">
+      Send Message
+    </button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 PMC Architecture & Interior Design. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
